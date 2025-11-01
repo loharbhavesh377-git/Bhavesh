@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Protected info</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 30px; }
+    .phone { font-size: 20px; font-weight: 600; }
+    .err { color: red; }
+  </style>
+</head>
+<body>
+  <script>
+    var p = prompt("Password daalo:");
+    if(p === "teeya") {
+      document.write("<h2>Phone number:</h2><div class='phone'>+919352184305</div>");
+    } else {
+      document.write("<h2 class='err'>Galat password</h2><p>Phone number dekhne ke liye sahi password daalo.</p>");
+    }
+  </script>
+  <noscript>
+    <p><em>JavaScript chalu karo tabhi phone number dikhayega.</em></p>
+  </noscript>
+</body>
+</html>
